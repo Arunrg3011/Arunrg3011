@@ -1,90 +1,95 @@
 # 👋 Hey, I'm Arun
 
-### Full-Stack Developer · AI/ML Developer · Builder
+### `Full-Stack Developer` · `AI/ML Builder` · `IT Student`
 
 <p align="center">
-  <a href="https://portfolio-arun3011.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/arunrg3011">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/ARUNRG3005">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+
+**I build web applications, AI-powered products, and tools that solve real problems.**
+
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+modern+web+experiences;Creating+AI-powered+applications;Turning+ideas+into+real+products;Always+learning.+Always+building." alt="Typing SVG" />
+
+`React` · `TypeScript` · `Node.js` · `Python` · `AI/ML` · `PostgreSQL` · `MongoDB`
+
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## ⚡ About Me
 
-I'm **Arun**, an Information Technology student and developer who enjoys turning ideas into useful digital products.
+I'm **R G Arun**, an Information Technology student and developer from India 🇮🇳.
 
-I work across **Full-Stack Development, AI/ML, and modern UI/UX**, with a strong interest in building applications that solve real-world problems.
+I enjoy turning ideas into **real, usable products** — from full-stack web applications and AI tools to productivity systems and client-focused software.
 
 ```text
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│   🚀 Build       →       🧠 Learn        →    🔥 Ship  │
-│                                                         │
-│   Web Apps       →        AI / ML         →   Products  │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│   💡 IDEA  ──────►  🧠 BUILD  ──────►  🚀 SHIP            │
+│                                                             │
+│   Web Apps        AI / ML             Real Products         │
+│   UI / UX         APIs                Useful Solutions      │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-* 🔭 Currently building **AI-powered & full-stack applications**
-* 🌱 Exploring **AI Engineering, ML and modern web architecture**
-* 💡 Interested in **AI × Web × Product Development**
-* 🧪 Love experimenting with new technologies
-* 📚 Researching and working on technical projects
-* 🎯 Goal: Build products that are actually useful
+### Currently focused on
+
+* 🚀 Full-Stack Web Development
+* 🤖 AI Engineering & Machine Learning
+* 🧠 AI-powered applications
+* 🎨 Modern UI/UX & interactive experiences
+* 📊 Data-driven applications
+* 🔬 Technical research & project development
 
 ---
 
-## ⚡ What I Build
+# 🧠 What I Build
 
 <table>
 <tr>
 <td width="33%" align="center">
 
-### 🌐 Full Stack
+## 🌐 Full Stack
 
 React
+TypeScript
+JavaScript
 Node.js
 Express
-Tailwind CSS
 REST APIs
-PostgreSQL / MySQL
+PostgreSQL
+MySQL
+MongoDB
 
 </td>
 
 <td width="33%" align="center">
 
-### 🤖 AI / ML
+## 🤖 AI / ML
 
 Python
 Machine Learning
 AI APIs
-Data Analysis
 Recommendation Systems
-Computer Vision
+OCR
+Data Analysis
+AI Assistants
+Automation
 
 </td>
 
 <td width="33%" align="center">
 
-### 🎨 Product
+## 🎨 Product
 
 UI / UX
 Responsive Design
-Animations
 Dashboards
+Animations
+3D Interfaces
 Design Systems
-User-focused Apps
+Product Development
 
 </td>
 </tr>
@@ -92,168 +97,225 @@ User-focused Apps
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 What I'm Building
+
+## 🛡️ Ragguard
+
+**AI-powered anti-ragging / campus safety platform**
+
+A modern application focused on creating a safer educational environment through technology.
+
+**Focus:** `TypeScript` · `AI` · `Web Application` · `Safety`
+
+---
+
+## 🎬 AI Campus Media Studio
+
+A creative application designed around AI-assisted campus media and content creation.
+
+**Focus:** `Dart` · `AI` · `Mobile Development` · `Media`
+
+---
+
+## 🧠 Arise — Personal AI OS
+
+A personal productivity operating system combining:
+
+`Tasks` · `Calendar` · `Habits` · `Notes` · `Projects` · `Analytics` · `AI`
+
+### Core idea
+
+> **Your personal data + productivity tools + AI in one place.**
+
+**Stack:** `React` · `TypeScript` · `Node.js` · `PostgreSQL` · `Prisma` · `AI APIs`
+
+---
+
+## 🏛️ SchemeLink
+
+An AI-powered government scheme discovery and matching platform.
+
+### Features
+
+* 🔎 Government scheme discovery
+* 🤖 AI-powered assistance
+* 📄 OCR-based document processing
+* 🌐 Multilingual experience
+* 📱 Responsive web application
+
+**Stack:** `React` · `JavaScript` · `Tailwind CSS` · `Node.js` · `AI/OCR`
+
+---
+
+# 🧪 AI & Research Projects
+
+### 🎓 AI Book / Online Course Recommender
+
+An AI-enabled recommendation system designed to help users discover suitable learning resources.
+
+**Focus:** `AI` · `Recommendation Systems` · `Education Technology`
+
+📜 Research work presented at **ICSDET'26**
+
+---
+
+### #️⃣ Context-Aware Hashtag Generation
+
+A Python-based AI project focused on generating relevant hashtags based on content context.
+
+**Stack:** `Python` · `AI` · `NLP`
+
+---
+
+# 💻 Web & Product Projects
+
+| Project                            | Focus                   | Technology |
+| ---------------------------------- | ----------------------- | ---------- |
+| 🎨 2025 Portfolio                  | Developer portfolio     | TypeScript |
+| 📄 Resume Maker                    | Resume creation         | JavaScript |
+| 💇 TrendTrim Salon                 | Salon management / web  | JavaScript |
+| ☕ Cafe Menu Card Generator         | Menu generation         | TypeScript |
+| 🏨 Hospitality                     | Hospitality application | TypeScript |
+| 🏛️ Anii Gold Scheme Admin         | Admin system            | PHP        |
+| 🎬 Anime Store                     | E-commerce              | JavaScript |
+| 🎟️ KLN Event Register             | Event registration      | HTML       |
+| 👨‍💼 Advanced Employee Management | Employee management     | Java       |
+| 🔐 Login & Signup                  | Authentication UI       | CSS        |
+| 🎨 Profile Official Web            | Personal website        | HTML       |
+
+---
+
+# 🛠️ Tech Stack
 
 ### Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css" />
-</p>
+`C` `C++` `Java` `Python` `JavaScript` `TypeScript` `HTML` `CSS`
 
 ### Frontend
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,threejs" />
-</p>
+`React` `Tailwind CSS` `Vite` `Three.js`
 
-### Backend & Database
+### Backend
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb,prisma" />
-</p>
+`Node.js` `Express.js` `REST API`
+
+### Databases
+
+`PostgreSQL` `MySQL` `MongoDB` `SQLite` `Prisma`
 
 ### AI / Data
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
-</p>
+`Python` `Machine Learning` `AI APIs` `OCR` `Recommendation Systems` `Data Analysis`
 
-### Tools & Platforms
+### Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render,supabase,figma" />
-</p>
+`Git` `GitHub` `VS Code` `Figma` `Vercel` `Render` `Supabase`
 
 ---
 
-# 🚀 Featured Projects
-
-### 🧠 Arise — Personal AI Operating System
-
-> A personal productivity ecosystem combining tasks, habits, notes, projects, analytics and AI assistance.
-
-**Stack:** React · Node.js · PostgreSQL · Prisma · AI APIs
-
-**Highlights**
-
-* 🤖 AI assistant with personal context
-* 📅 Calendar & task management
-* 📊 Productivity analytics
-* 📝 Notes & journal
-* 🔥 Habit tracking
-* 🐙 GitHub integration
-
----
-
-### 🏛️ SchemeLink
-
-> A multilingual platform designed to help users discover and understand government welfare schemes.
-
-**Stack:** React · Tailwind CSS · Node.js · Database · OCR / AI
-
-**Highlights**
-
-* 🌐 Multilingual support
-* 📄 Document assistance
-* 🔎 Scheme discovery
-* 🤖 AI-powered guidance
-* 📱 Responsive interface
-
----
-
-### 🎓 AI Course Recommender
-
-> AI-enabled course recommendation system with multilingual learning support.
-
-**Focus:** AI · Recommendation Systems · Education Technology
-
-📜 Presented at **ICSDET'26**
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ARUNRG3005&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARUNRG3005&layout=compact&hide_border=true&langs_count=8" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ARUNRG3005&hide_border=true" />
-</p>
-
----
-
-## 🐍 Contribution Journey
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ARUNRG3005/ARUNRG3005/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
-</p>
-
----
-
-## 🏆 Experience & Achievements
-
-| 🚀 Area        | Highlights                                         |
-| -------------- | -------------------------------------------------- |
-| 💻 Development | Full-stack web & application development           |
-| 🤖 AI / ML     | Machine learning, AI APIs & recommendation systems |
-| 🎨 UI/UX       | Responsive interfaces & product design             |
-| 🧪 Research    | Technical research & paper presentation            |
-| 🏢 Internships | Software, Web, Python & UI/UX experience           |
-| 👥 Leadership  | Team development & project coordination            |
-
----
-
-## 📚 Currently Exploring
+# 📊 GitHub Journey
 
 ```text
-AI Engineering       ███████████████████░   95%
-Full-Stack Development ███████████████████░   95%
-Machine Learning     ████████████████░░░░   80%
-Cloud & Deployment   ███████████████░░░░░   75%
-System Design        █████████████░░░░░░░   65%
-Open Source          ███████████░░░░░░░░░   55%
+22 Public Repositories
+        │
+        ├── 🌐 Full-Stack Applications
+        ├── 🤖 AI / ML Projects
+        ├── 🎨 UI / UX Experiments
+        ├── 📱 Application Development
+        ├── 🔬 Research Projects
+        └── 🧪 Technical Experiments
+```
+
+### My approach
+
+```text
+LEARN
+  ↓
+BUILD
+  ↓
+BREAK
+  ↓
+DEBUG
+  ↓
+IMPROVE
+  ↓
+SHIP 🚀
 ```
 
 ---
 
-## 💭 My Developer Philosophy
+# 🏆 Experience & Highlights
 
-> **Don't just learn technology. Build something with it.**
-
-I believe the best way to learn is to take an idea, break it down, build it, fail, improve it, and ship it.
-
----
-
-## 🌐 Let's Connect
-
-<p align="center">
-
-<a href="https://portfolio-arun3011.vercel.app">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit-111827?style=for-the-badge" />
-</a>
-
-<a href="https://www.linkedin.com/in/arunrg3011">
-<img src="https://img.shields.io/badge/LinkedIn-Arun%20RG-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:your-email@example.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</p>
+* 💻 Full-stack application development
+* 🤖 AI / ML project development
+* 🎨 UI/UX design & frontend development
+* 🔬 Technical research & paper presentation
+* 🏢 Software development internship experience
+* 🧑‍💻 Web & Python development internships
+* 👥 Team development & project coordination
+* 🚀 Multiple real-world projects
 
 ---
 
+# 📚 Currently Learning
+
+```text
+Full-Stack Development    ████████████████████
+AI Engineering             ███████████████████░
+Machine Learning           █████████████████░░░
+System Design              ███████████████░░░░░
+Cloud & Deployment         ███████████████░░░░░
+Open Source                ████████████░░░░░░░░
+```
+
+---
+
+# 💭 Developer Philosophy
+
+> ### **Don't just learn technology. Build with it.**
+
+Every project teaches me something new.
+
+Every bug makes me better.
+
+Every finished project becomes another step forward.
+
+---
+
+# 🌐 Explore My Work
+
+### 💻 Projects
+
+Explore my repositories and experiments → **Repositories**
+
+### 🎨 Portfolio
+
+My portfolio contains selected projects, skills and work.
+
+### 💼 Professional
+
+Connect with me for development, collaboration and technology.
+
+---
+
+# ⭐ If You Like My Work
+
+If something here helps you or catches your interest:
+
+**⭐ Star it · 🍴 Fork it · 👀 Explore it · 🤝 Let's build**
+
+---
+
 <p align="center">
 
-### ⭐ If you find something interesting here, explore the repositories.
+### `BUILD • LEARN • EXPERIMENT • SHIP`
 
-<img src="https://komarev.com/ghpvc/?username=ARUNRG3005&style=flat-square&color=blue" alt="Profile views" />
+**Thanks for visiting my profile! 🚀**
 
 </p>
 
 <p align="center">
-  <i>Building. Learning. Experimenting. Repeating. 🚀</i>
+
+`Made with curiosity, caffeine & lots of debugging.` ☕💻
+
 </p>
