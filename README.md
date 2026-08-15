@@ -29,7 +29,7 @@ I work across **Full-Stack Development, AI/ML, and modern UI/UX**, with a strong
 ```text
 ┌─────────────────────────────────────────────────────────┐
 │                                                         │
-│   🚀 Build        →        🧠 Learn        →   🔥 Ship  │
+│   🚀 Build       →       🧠 Learn        →    🔥 Ship  │
 │                                                         │
 │   Web Apps       →        AI / ML         →   Products  │
 │                                                         │
