@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="t d">
+<title id="t">Arun's engineering arsenal</title><desc id="d">Four premium dark interface panels for languages, full-stack engineering, AI and data, and security and delivery.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09111F"/><stop offset="1" stop-color="#15172A"/></linearGradient>
+ <linearGradient id="line" x1="0" x2="1"><stop stop-color="#4DE4D2"/><stop offset=".5" stop-color="#6D9EFF"/><stop offset="1" stop-color="#B18CFF"/></linearGradient>
+</defs>
+<rect width="1120" height="300" rx="18" fill="url(#bg)" stroke="#293B59"/>
+<text x="28" y="35" fill="#53E2D0" font-family="monospace" font-size="11" letter-spacing="2">LOADOUT / ENGINEERING ARSENAL</text>
+<text x="1090" y="35" text-anchor="end" fill="#778BAA" font-family="monospace" font-size="10">SELECTED TECHNOLOGIES</text>
+<path d="M28 52H1092" stroke="#324563"/>
+<g font-family="monospace">
+ <g transform="translate(28 72)"><rect width="255" height="190" rx="10" fill="#0D1A2A" stroke="#35506F"/><path d="M0 38H255" stroke="#35506F"/><text x="16" y="25" fill="#51E2D0" font-size="10" letter-spacing="1.5">01 / LANGUAGES</text><text x="18" y="72" fill="#EDF4FF" font-size="16">Python</text><text x="18" y="103" fill="#EDF4FF" font-size="16">TypeScript / JavaScript</text><text x="18" y="134" fill="#EDF4FF" font-size="16">Java · C · C++</text><text x="18" y="165" fill="#8DA2BE" font-size="11">HTML · CSS</text></g>
+ <g transform="translate(300 72)"><rect width="255" height="190" rx="10" fill="#0D1A2A" stroke="#35506F"/><path d="M0 38H255" stroke="#35506F"/><text x="16" y="25" fill="#72A6FF" font-size="10" letter-spacing="1.5">02 / FULL-STACK</text><text x="18" y="72" fill="#EDF4FF" font-size="16">React · Next.js</text><text x="18" y="103" fill="#EDF4FF" font-size="16">Node · Express</text><text x="18" y="134" fill="#EDF4FF" font-size="16">Flutter · Laravel</text><text x="18" y="165" fill="#8DA2BE" font-size="11">REST APIs · Responsive UI</text></g>
+ <g transform="translate(572 72)"><rect width="255" height="190" rx="10" fill="#0D1A2A" stroke="#35506F"/><path d="M0 38H255" stroke="#35506F"/><text x="16" y="25" fill="#A99AFF" font-size="10" letter-spacing="1.5">03 / AI + DATA</text><text x="18" y="72" fill="#EDF4FF" font-size="16">RAG · NLP · OCR</text><text x="18" y="103" fill="#EDF4FF" font-size="16">AI Agents · Retrieval</text><text x="18" y="134" fill="#EDF4FF" font-size="16">PostgreSQL · MySQL</text><text x="18" y="165" fill="#8DA2BE" font-size="11">MongoDB · pgvector</text></g>
+ <g transform="translate(844 72)"><rect width="248" height="190" rx="10" fill="#0D1A2A" stroke="#35506F"/><path d="M0 38H248" stroke="#35506F"/><text x="16" y="25" fill="#C09AFF" font-size="10" letter-spacing="1.5">04 / SECURITY + OPS</text><text x="18" y="72" fill="#EDF4FF" font-size="16">AES-GCM · HMAC</text><text x="18" y="103" fill="#EDF4FF" font-size="16">Firebase · Supabase</text><text x="18" y="134" fill="#EDF4FF" font-size="16">Git · GitHub · Figma</text><text x="18" y="165" fill="#8DA2BE" font-size="11">Vercel · Grafana k6</text></g>
+</g>
+<path d="M28 280H1092" stroke="url(#line)" stroke-width="2"/>
+</svg>
