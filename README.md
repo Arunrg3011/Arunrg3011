@@ -260,9 +260,11 @@ Mobile UI validation and testing across Android and iOS, issue documentation, re
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-EXPLORE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arunrg3011?tab=repositories)
-[![Stars](https://img.shields.io/badge/STARRED-INTERESTS-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arunrg3011?tab=stars)
-[![Commits](https://img.shields.io/badge/BUILD-LOG-101827?style=for-the-badge&logo=git&logoColor=white)](https://github.com/Arunrg3011/Arunrg3011/commits/main)
+<a href="https://github.com/Arunrg3011?tab=repositories"><b>▣ REPOSITORY VAULT</b></a>
+&nbsp; // &nbsp;
+<a href="https://github.com/Arunrg3011?tab=stars"><b>★ STARRED WORK</b></a>
+&nbsp; // &nbsp;
+<a href="https://github.com/Arunrg3011/Arunrg3011/commits/main"><b>⌘ BUILD LOG</b></a>
 
 <sub>GitHub's native contribution graph and activity timeline live below this README.</sub>
 
