@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Arun's engineering stack atlas</title>
+<desc id="desc">A dark technical map showing programming languages, application engineering, AI and data, and tools.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091422"/><stop offset="1" stop-color="#101d2e"/></linearGradient>
+ <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#55dfd0"/><stop offset=".55" stop-color="#65a8ff"/><stop offset="1" stop-color="#b69cff"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7188a5" stroke-opacity=".08"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1200" height="390" rx="18" fill="url(#bg)"/><rect width="1200" height="390" rx="18" fill="url(#grid)"/>
+<text x="44" y="48" fill="#55dfd0" font-family="monospace" font-size="12" letter-spacing="3">STACK ATLAS / 2026</text>
+<text x="1154" y="48" fill="#748ba5" font-family="monospace" font-size="11" text-anchor="end">TOOLS ARE MATERIALS. SYSTEMS ARE THE WORK.</text>
+<path d="M40 68H1160" stroke="#7891ab" stroke-opacity=".22"/>
+<g font-family="monospace">
+ <g transform="translate(42 94)">
+  <rect width="265" height="248" rx="12" fill="#0e1d2c" stroke="#29435b"/>
+  <path d="M0 45H265" stroke="#29435b"/>
+  <text x="20" y="29" fill="#55dfd0" font-size="11" letter-spacing="2">01 / LANGUAGES</text>
+  <g fill="#e3edf8" font-size="15">
+   <text x="20" y="81">Python</text><text x="137" y="81">TypeScript</text>
+   <text x="20" y="119">JavaScript</text><text x="137" y="119">Java</text>
+   <text x="20" y="157">C / C++</text><text x="137" y="157">HTML / CSS</text>
+  </g>
+  <path d="M20 190H245" stroke="#31506b"/><text x="20" y="216" fill="#7892ad" font-size="10">IMPLEMENTATION LAYER</text>
+ </g>
+ <g transform="translate(327 94)">
+  <rect width="265" height="248" rx="12" fill="#0e1d2c" stroke="#29435b"/>
+  <path d="M0 45H265" stroke="#29435b"/>
+  <text x="20" y="29" fill="#65a8ff" font-size="11" letter-spacing="2">02 / APPLICATIONS</text>
+  <g fill="#e3edf8" font-size="15">
+   <text x="20" y="81">React</text><text x="137" y="81">Next.js</text>
+   <text x="20" y="119">Node.js</text><text x="137" y="119">Express</text>
+   <text x="20" y="157">Flutter</text><text x="137" y="157">Laravel</text>
+  </g>
+  <path d="M20 190H245" stroke="#31506b"/><text x="20" y="216" fill="#7892ad" font-size="10">PRODUCT LAYER</text>
+ </g>
+ <g transform="translate(612 94)">
+  <rect width="265" height="248" rx="12" fill="#0e1d2c" stroke="#29435b"/>
+  <path d="M0 45H265" stroke="#29435b"/>
+  <text x="20" y="29" fill="#9aabff" font-size="11" letter-spacing="2">03 / DATA & AI</text>
+  <g fill="#e3edf8" font-size="15">
+   <text x="20" y="81">PostgreSQL</text><text x="20" y="119">MySQL / MongoDB</text>
+   <text x="20" y="157">RAG · NLP · OCR</text>
+  </g>
+  <path d="M20 190H245" stroke="#31506b"/><text x="20" y="216" fill="#7892ad" font-size="10">INTELLIGENCE LAYER</text>
+ </g>
+ <g transform="translate(897 94)">
+  <rect width="261" height="248" rx="12" fill="#0e1d2c" stroke="#29435b"/>
+  <path d="M0 45H261" stroke="#29435b"/>
+  <text x="20" y="29" fill="#c0a2ff" font-size="11" letter-spacing="2">04 / DELIVERY</text>
+  <g fill="#e3edf8" font-size="15">
+   <text x="20" y="81">Git · GitHub</text><text x="20" y="119">Firebase · Supabase</text>
+   <text x="20" y="157">Figma · Vercel · k6</text>
+  </g>
+  <path d="M20 190H241" stroke="#31506b"/><text x="20" y="216" fill="#7892ad" font-size="10">QUALITY & SHIPPING</text>
+ </g>
+</g>
+<circle cx="305" cy="214" r="4" fill="#55dfd0"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="590" cy="214" r="4" fill="#65a8ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="875" cy="214" r="4" fill="#b69cff"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="44" y="370" fill="#718aa4" font-family="monospace" font-size="10" letter-spacing="1.7">SELECTED TOOLS FROM PROJECT IMPLEMENTATIONS · NOT A SKILL RATING</text>
+</svg>
