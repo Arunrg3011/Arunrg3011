@@ -37,7 +37,7 @@
  <g transform="translate(612 94)">
   <rect width="265" height="248" rx="12" fill="#0e1d2c" stroke="#29435b"/>
   <path d="M0 45H265" stroke="#29435b"/>
-  <text x="20" y="29" fill="#9aabff" font-size="11" letter-spacing="2">03 / DATA & AI</text>
+  <text x="20" y="29" fill="#9aabff" font-size="11" letter-spacing="2">03 / DATA &amp; AI</text>
   <g fill="#e3edf8" font-size="15">
    <text x="20" y="81">PostgreSQL</text><text x="20" y="119">MySQL / MongoDB</text>
    <text x="20" y="157">RAG · NLP · OCR</text>
@@ -52,7 +52,7 @@
    <text x="20" y="81">Git · GitHub</text><text x="20" y="119">Firebase · Supabase</text>
    <text x="20" y="157">Figma · Vercel · k6</text>
   </g>
-  <path d="M20 190H241" stroke="#31506b"/><text x="20" y="216" fill="#7892ad" font-size="10">QUALITY & SHIPPING</text>
+  <path d="M20 190H241" stroke="#31506b"/><text x="20" y="216" fill="#7892ad" font-size="10">QUALITY &amp; SHIPPING</text>
  </g>
 </g>
 <circle cx="305" cy="214" r="4" fill="#55dfd0"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
