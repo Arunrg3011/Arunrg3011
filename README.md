@@ -1,213 +1,287 @@
 <!--
-  ARUN R. G. — GitHub profile
-  A research-to-product engineering portfolio.
+  ARUN R. G. / PROFILE INTERFACE
+  Theme: Cipher Forge — cryptography × gaming HUD × AI engineering.
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Arunrg3011/Arunrg3011/main/assets/fieldnotes-hero.svg" width="100%" alt="Arun R. G. — Build systems. Connect ideas." />
+  <img src="./assets/cipher-forge-hero.svg" width="100%" alt="Arun RG — Cipher Forge engineering profile" />
   <br/>
 
-  <p>
-    <a href="https://portfolio-arun3011.vercel.app"><b>↗ PORTFOLIO</b></a>
-    &nbsp; / &nbsp;
-    <a href="https://www.linkedin.com/in/arunrg3011"><b>↗ LINKEDIN</b></a>
-    &nbsp; / &nbsp;
-    <a href="https://github.com/Arunrg3011?tab=repositories"><b>↗ PROJECT ARCHIVE</b></a>
-  </p>
+  <a href="https://portfolio-arun3011.vercel.app">PORTFOLIO ↗</a>
+  &nbsp; // &nbsp;
+  <a href="https://www.linkedin.com/in/arunrg3011">LINKEDIN ↗</a>
+  &nbsp; // &nbsp;
+  <a href="https://github.com/Arunrg3011?tab=repositories">PROJECT VAULT ↗</a>
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <sub>01 / THE PERSON BEHIND THE BUILDS</sub>
-      <h2>Hey, I'm Arun.</h2>
-      <p>I'm an Information Technology undergraduate, AI engineer, and full-stack developer interested in turning complex ideas into useful software.</p>
-      <p>I work across <b>AI systems, backend architecture, web and mobile applications, and product engineering</b>. I enjoy the full cycle: understanding a problem, researching an approach, designing the system, building it, testing it, and improving what ships.</p>
-      <p><b>My north star:</b> engineering that is useful, explainable, and built with intent.</p>
-    </td>
-    <td width="42%" valign="top">
-      <sub>02 / CURRENT RESEARCH BUILD</sub>
-      <h2>SYNORA AI</h2>
-      <p><b>Beyond documents. Into intelligence.</b></p>
-      <p>An agentic research-intelligence platform exploring how AI can connect evidence across papers—not just retrieve passages from one document.</p>
-      <ul>
-        <li>Custom RAG and semantic retrieval</li>
-        <li>Paper and methodology comparison</li>
-        <li>Research-gap and contradiction analysis</li>
-        <li>Multi-agent workflows and knowledge graphs</li>
-        <li>Evidence-linked answers with page references</li>
-      </ul>
-      <p><sub>IN DEVELOPMENT · MODEL EXPERIMENTS UNDERWAY</sub></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <code>PLAYER: ARUN RG</code> &nbsp; <code>CLASS: AI ENGINEER</code> &nbsp; <code>MODE: BUILDING</code> &nbsp; <code>REGION: INDIA</code>
+</div>
 
 ---
 
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### 01 / PLAYER PROFILE
+
+## Hey, I'm Arun.
+
+Information Technology undergraduate, AI engineer, and full-stack developer focused on building intelligent products with secure, reliable foundations.
+
+I work across **AI systems, application architecture, backend engineering, and web/mobile experiences**. I like understanding the problem deeply, designing the system, and taking it through implementation, testing, and deployment.
+
+**Current focus**
+- Building practical AI systems beyond basic API wrappers.
+- Designing secure application flows and privacy-aware features.
+- Engineering end-to-end products with thoughtful UX.
+- Exploring retrieval, agents, and research intelligence.
+
+</td>
+<td width="42%" valign="top">
+
+### 02 / ACTIVE INTELLIGENCE
+
+## SYNORA AI
+
+**Research, connected.**
+
+An in-development research-intelligence system exploring how AI can connect evidence across papers and help researchers reason across sources.
+
+- Semantic retrieval and custom RAG
+- Paper and methodology comparison
+- Research-gap and contradiction discovery
+- Agentic workflows and knowledge graphs
+- Evidence-linked answers
+
+<sub>STATUS: IN DEVELOPMENT</sub>
+
+</td>
+</tr>
+</table>
+
 <div align="center">
-  <sub>03 / HOW I TURN QUESTIONS INTO WORKING SYSTEMS</sub>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/Arunrg3011/Arunrg3011/main/assets/research-to-product.svg" width="100%" alt="Research, architect, engineer, deliver — an animated workflow" />
+  <sub>03 / CORE LOOP</sub>
+  <h3>DECODE → DESIGN → BUILD → SHIP</h3>
+  <p><code>RESEARCH</code> ━━━ <code>ARCHITECTURE</code> ━━━ <code>ENGINEERING</code> ━━━ <code>ITERATION</code></p>
 </div>
 
-## Selected work / Systems I've built
+---
+
+## 04 / Featured missions
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 — PRIVACY ENGINEERING</sub>
-      <h3><a href="https://github.com/Arunrg3011/REBOOT---SELFCARE-AI">REBOOT / Selfcare AI ↗</a></h3>
-      <p>A personal growth and self-improvement platform combining habit systems, focus sessions, quests, journaling, and a private wellness vault.</p>
-      <p><b>Engineering detail:</b> browser-side AES-GCM encryption, key wrapping, signed backend requests, replay protection, httpOnly sessions, and server-side authorization.</p>
-      <sub>REACT · TYPESCRIPT · NODE.JS · AES-GCM · HMAC</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 — PERSONAL AI SYSTEMS</sub>
-      <h3><a href="https://github.com/Arunrg3011/Arise_personal_AI">ARISE / Personal AI OS ↗</a></h3>
-      <p>A personal operating system bringing tasks, calendar, habits, journals, notes, spending, and a knowledge layer into one workspace.</p>
-      <p><b>Engineering detail:</b> full-stack application architecture, PostgreSQL with pgvector, Prisma, real-time features, and AI-assisted workflows.</p>
-      <sub>REACT · VITE · EXPRESS · POSTGRESQL · PRISMA · PGVECTOR</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>03 — SAFETY-FOCUSED SOFTWARE</sub>
-      <h3><a href="https://github.com/Arunrg3011/Ragguard">RAGGUARD / Campus Safety ↗</a></h3>
-      <p>A campus incident-reporting and safety platform designed around secure reporting, AI-assisted risk assessment, emergency SOS, wellbeing check-ins, and operational analytics.</p>
-      <p><b>Engineering detail:</b> role-aware workflows, incident lifecycle, audit trail, risk telemetry, and relational data.</p>
-      <sub>REACT · TYPESCRIPT · NODE.JS · EXPRESS · MYSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>04 — CREATIVE ENGINEERING</sub>
-      <h3><a href="https://github.com/Arunrg3011/portfolio-2026">PORTFOLIO / 2026 ↗</a></h3>
-      <p>A cinematic portfolio built as an interactive experience rather than a static project list.</p>
-      <p><b>Engineering detail:</b> scroll-driven video, GSAP transitions, 3D interaction, WebGL visuals, responsive composition, and performance-aware motion.</p>
-      <sub>NEXT.JS · REACT · GSAP · THREE.JS · WEBGL · TAILWIND</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>05 — AI-ASSISTED CREATION</sub>
-      <h3><a href="https://github.com/Arunrg3011/resume-maker">AI RESUME BUILDER & PARSER ↗</a></h3>
-      <p>A resume workflow with guided editing, PDF parsing, AI-assisted writing, ATS-oriented suggestions, multiple templates, and PDF export.</p>
-      <p><b>Engineering detail:</b> structured document extraction and human-reviewed AI suggestions.</p>
-      <sub>REACT · JAVASCRIPT · GOOGLE GEMINI · PDF</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>06 — RESEARCH & RECOMMENDATION</sub>
-      <h3><a href="https://github.com/Arunrg3011/AI-Book-Online-Course-Recommender-System-">AI LEARNING RECOMMENDER ↗</a></h3>
-      <p>An AI-enabled course and book recommendation project focused on multilingual learning support.</p>
-      <p><b>Research connection:</b> the work was presented at ICSDET'26; see the research note below.</p>
-      <sub>AI · RECOMMENDATION SYSTEMS · EDUCATION</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [REBOOT / SELFCARE AI ↗](https://github.com/Arunrg3011/REBOOT---SELFCARE-AI)
+
+<sub>PRIVACY ENGINEERING · PERSONAL WELLNESS</sub>
+
+A self-improvement platform built around habits, focus sessions, quests, journaling, and a private vault.
+
+**Security layer:** browser-side AES-GCM encryption, key wrapping, HMAC-signed requests, replay protection, and server-side authorization.
+
+<sub>REACT · TYPESCRIPT · NODE.JS · AES-GCM · HMAC</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [ARISE / PERSONAL AI OS ↗](https://github.com/Arunrg3011/Arise_personal_AI)
+
+<sub>PERSONAL SYSTEMS · AI WORKFLOWS</sub>
+
+A personal workspace bringing tasks, calendar, habits, journals, notes, spending, and knowledge workflows together.
+
+**System layer:** full-stack architecture with PostgreSQL, pgvector, Prisma, and AI-assisted workflows.
+
+<sub>REACT · VITE · EXPRESS · POSTGRESQL · PRISMA</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [RAGGUARD / CAMPUS SAFETY ↗](https://github.com/Arunrg3011/Ragguard)
+
+<sub>SAFETY SYSTEMS · BACKEND ENGINEERING</sub>
+
+A campus incident-reporting and safety platform with AI-assisted risk assessment, emergency SOS, wellbeing check-ins, and analytics.
+
+**System layer:** role-aware workflows, incident lifecycle, audit trail, and relational data.
+
+<sub>REACT · TYPESCRIPT · NODE.JS · EXPRESS · MYSQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [PORTFOLIO / 2026 ↗](https://github.com/Arunrg3011/portfolio-2026)
+
+<sub>CREATIVE DEVELOPMENT · INTERACTIVE WEB</sub>
+
+A cinematic portfolio designed as an interactive experience, not a static project list.
+
+**Experience layer:** scroll-driven motion, GSAP transitions, 3D interaction, WebGL visuals, and responsive storytelling.
+
+<sub>NEXT.JS · REACT · GSAP · THREE.JS · WEBGL</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AI RESUME BUILDER & PARSER ↗](https://github.com/Arunrg3011/resume-maker)
+
+<sub>AI PRODUCTIVITY · DOCUMENT INTELLIGENCE</sub>
+
+A resume workflow with PDF parsing, guided editing, AI-assisted writing, ATS-oriented suggestions, templates, and export.
+
+<sub>REACT · JAVASCRIPT · GOOGLE GEMINI · PDF</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [AI LEARNING RECOMMENDER ↗](https://github.com/Arunrg3011/AI-Book-Online-Course-Recommender-System-)
+
+<sub>APPLIED AI · EDUCATION RESEARCH</sub>
+
+An AI-enabled course and book recommendation project focused on multilingual learning support.
+
+Presented at **ICSDET'26**.
+
+<sub>AI · RECOMMENDATION SYSTEMS · MULTILINGUAL LEARNING</sub>
+
+</td>
+</tr>
 </table>
 
 <details>
-  <summary><b>More builds & experiments</b> — open the project shelf</summary>
-  <br/>
+<summary><b>OPEN THE SIDE QUESTS / More projects</b></summary>
+<br/>
 
-  | Build | Area |
-  |---|---|
-  | [SchemeLink](https://github.com/Arunrg3011/Schemelink) | OCR-assisted government-scheme discovery |
-  | [Context-Aware Hashtag Generation](https://github.com/Arunrg3011/Context-Aware-Hashtag-Generation) | NLP |
-  | [AI Campus Media Studio](https://github.com/Arunrg3011/AI-CAMPUS-MEDIA-STUDIO) | Flutter · Laravel · Figma integration · *private repository* |
-  | [Hospitality](https://github.com/Arunrg3011/hospitality) | Web application |
-  | [Anii Gold Scheme Admin](https://github.com/Arunrg3011/Anii_Gold_Scheme_Admin) | Administration system |
-  | [TrendTrim Salon](https://github.com/Arunrg3011/TrendTrim_Salon) | Business application |
-  | [Cafe Menu Card Generator](https://github.com/Arunrg3011/CAFE-MENU-CARD-GENERATOR) | Design / generator |
-  | [Anime Store](https://github.com/Arunrg3011/Anime-Store) | E-commerce |
-  | [KLN Event Register](https://github.com/Arunrg3011/KLN-EVENT-REGISTER) | Event registration |
-  | [Employee Management](https://github.com/Arunrg3011/AdvancedEmployeeManagement.java) | Java application |
+| Project | Focus |
+|---|---|
+| [SchemeLink](https://github.com/Arunrg3011/Schemelink) | OCR-assisted government-scheme discovery |
+| [Context-Aware Hashtag Generation](https://github.com/Arunrg3011/Context-Aware-Hashtag-Generation) | NLP |
+| [Cafe Menu Card Generator](https://github.com/Arunrg3011/CAFE-MENU-CARD-GENERATOR) | Generator / product UI |
+| [TrendTrim Salon](https://github.com/Arunrg3011/TrendTrim_Salon) | Business application |
+| [Anime Store](https://github.com/Arunrg3011/Anime-Store) | E-commerce |
+| [KLN Event Register](https://github.com/Arunrg3011/KLN-EVENT-REGISTER) | Event registration |
+| [Employee Management](https://github.com/Arunrg3011/AdvancedEmployeeManagement.java) | Java application |
+| [AI Campus Media Studio](https://github.com/Arunrg3011/AI-CAMPUS-MEDIA-STUDIO) | Flutter · Laravel · Figma integration |
 
 </details>
 
 ---
 
-## Engineering toolkit
+## 05 / Engineering arsenal
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Arunrg3011/Arunrg3011/main/assets/stack-atlas.svg" width="100%" alt="Arun's engineering stack atlas" />
-</p>
+<div align="center">
+  <img src="./assets/engineering-arsenal.svg" width="100%" alt="Engineering arsenal: languages, full-stack, AI and data, security and operations" />
+</div>
 
 <table>
-  <tr>
-    <td valign="top" width="33%">
-      <b>AI & research</b><br/>
-      RAG · Semantic search · NLP · OCR · Recommendation systems · AI agents · Knowledge graphs
-    </td>
-    <td valign="top" width="33%">
-      <b>Application engineering</b><br/>
-      REST APIs · Authentication · Data modelling · Encryption · Real-time systems · Responsive UI
-    </td>
-    <td valign="top" width="33%">
-      <b>Quality & delivery</b><br/>
-      Git · GitHub · Firebase · Vercel · Figma · Grafana k6 · Android / iOS testing
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top">
+
+**AI & research**
+
+RAG · Semantic search · NLP · OCR · Recommendation systems · AI agents · Knowledge graphs
+
+</td>
+<td width="33%" valign="top">
+
+**Application engineering**
+
+REST APIs · Authentication · Data modelling · Encryption · Real-time systems · Responsive UI
+
+</td>
+<td width="33%" valign="top">
+
+**Quality & delivery**
+
+Git · GitHub · Firebase · Supabase · Vercel · Figma · Grafana k6 · Android / iOS testing
+
+</td>
+</tr>
 </table>
 
-## Research, experience & community
+## 06 / Field record
 
 <table>
-  <tr>
-    <td width="25%" valign="top"><sub>RESEARCH</sub></td>
-    <td valign="top">
-      <b>AI-Enabled Course Recommender System with Multilingual Learning Support</b><br/>
-      Presented at the <b>International Conference on Sustainable Development in Engineering and Technology (ICSDET'26)</b>, March 25, 2026.<br/>
-      <a href="https://github.com/Arunrg3011/AI-Book-Online-Course-Recommender-System-">Project repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>INDUSTRY</sub></td>
-    <td valign="top">
-      <b>Software Development Intern — Tyknot</b><br/>
-      Mobile application UI validation and testing across Android and iOS, issue documentation, regression checks, and backend load-testing preparation with Grafana k6.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>EDUCATION</sub></td>
-    <td valign="top">
-      <b>B.Tech — Information Technology</b><br/>
-      K. L. N. College of Engineering · 2024–2028
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>COMMUNITY</sub></td>
-    <td valign="top">
-      <b>Coordinator — Open Source Innovation Club</b><br/>
-      <b>VIBE CRAFT</b> — Certificate of Participation, Google Developer Groups (On-Campus KLNCE), February 25, 2026.
-    </td>
-  </tr>
+<tr>
+<td width="22%"><sub>RESEARCH</sub></td>
+<td>
+
+**AI-Enabled Course Recommender System with Multilingual Learning Support**
+
+Presented at the **International Conference on Sustainable Development in Engineering and Technology (ICSDET'26)**, March 25, 2026.
+
+[Research project ↗](https://github.com/Arunrg3011/AI-Book-Online-Course-Recommender-System-)
+
+</td>
+</tr>
+<tr>
+<td><sub>INDUSTRY</sub></td>
+<td>
+
+**Software Development Intern — Tyknot**
+
+Mobile UI validation and testing across Android and iOS, issue documentation, regression checks, and backend load-testing preparation with Grafana k6.
+
+</td>
+</tr>
+<tr>
+<td><sub>EDUCATION</sub></td>
+<td>
+
+**B.Tech — Information Technology** · K. L. N. College of Engineering · 2024–2028
+
+</td>
+</tr>
+<tr>
+<td><sub>COMMUNITY</sub></td>
+<td>
+
+**Coordinator — Open Source Innovation Club**
+
+**VIBE CRAFT** — Certificate of Participation, Google Developer Groups (On-Campus KLNCE), February 25, 2026.
+
+</td>
+</tr>
 </table>
 
 ---
 
-## GitHub / live telemetry
+## 07 / Player telemetry
 
 <div align="center">
-  <p><b>Explore live GitHub activity</b></p>
-  <p>
-    <a href="https://github.com/Arunrg3011?tab=repositories">Repositories & project history</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Arunrg3011?tab=stars">Starred work</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Arunrg3011/Arunrg3011/commits/main">Profile README commits</a>
-  </p>
-  <p><sub>GitHub's native contribution graph is displayed directly on the profile, below this README.</sub></p>
+
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-EXPLORE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arunrg3011?tab=repositories)
+[![Stars](https://img.shields.io/badge/STARRED-INTERESTS-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arunrg3011?tab=stars)
+[![Commits](https://img.shields.io/badge/BUILD-LOG-101827?style=for-the-badge&logo=git&logoColor=white)](https://github.com/Arunrg3011/Arunrg3011/commits/main)
+
+<sub>GitHub's native contribution graph and activity timeline live below this README.</sub>
+
 </div>
 
 ---
 
 <div align="center">
-  <sub>LET'S BUILD SOMETHING THAT MATTERS</sub>
-  <h2>Ideas are interesting. Working systems are better.</h2>
-  <a href="https://portfolio-arun3011.vercel.app">PORTFOLIO</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/arunrg3011">LINKEDIN</a> &nbsp;·&nbsp;
-  <a href="mailto:rgarun111@gmail.com">EMAIL</a>
-  <br/><br/>
-  <hr width="72%" />
-  <sub>ARUN R. G. / RESEARCH → ENGINEERING → IMPACT</sub>
+
+<sub>FINAL OBJECTIVE / BUILD THINGS THAT MATTER</sub>
+
+# Think deeply. Build securely. Ship intelligently.
+
+<a href="https://portfolio-arun3011.vercel.app">PORTFOLIO</a>
+&nbsp; // &nbsp;
+<a href="https://www.linkedin.com/in/arunrg3011">LINKEDIN</a>
+&nbsp; // &nbsp;
+<a href="mailto:rgarun111@gmail.com">CONTACT</a>
+
+<sub>ARUN R. G. · AI ENGINEERING × FULL-STACK × SECURITY</sub>
+
 </div>
