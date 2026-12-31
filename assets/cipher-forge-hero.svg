@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">ARUN RG — Cipher Forge</title>
+<desc id="d">Premium dark cyber interface for an AI engineer and full-stack developer, combining cryptographic geometry, circuit paths and a game-inspired system dashboard.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B16"/><stop offset=".52" stop-color="#10182B"/><stop offset="1" stop-color="#15112A"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42E8D5"/><stop offset=".48" stop-color="#6A9CFF"/><stop offset="1" stop-color="#B28AFF"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#3BE5D0" stop-opacity=".22"/><stop offset="1" stop-color="#3BE5D0" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#90A4C4" stroke-opacity=".075"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
+<ellipse cx="940" cy="215" rx="310" ry="250" fill="url(#aura)" filter="url(#blur)"/>
+<path d="M28 70H1172M28 374H1172" stroke="#7890B2" stroke-opacity=".2"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+ <text x="54" y="46" fill="#52E4D1" font-size="12" letter-spacing="3">ARG // CIPHER FORGE</text>
+ <text x="1144" y="46" text-anchor="end" fill="#7486A7" font-size="10" letter-spacing="2">ENGINEERING PROFILE · 2026</text>
+ <text x="58" y="150" fill="#F2F6FF" font-size="64" font-weight="700" letter-spacing="-3">Engineer the</text>
+ <text x="58" y="218" fill="#F2F6FF" font-size="64" font-weight="700" letter-spacing="-3">unknown<span fill="#54E5D3">.</span></text>
+ <text x="62" y="264" fill="#A6B7D0" font-size="16" letter-spacing="1.5">AI SYSTEMS  /  FULL-STACK  /  CRYPTOGRAPHY</text>
+ <text x="62" y="302" fill="#7085A3" font-size="12" letter-spacing="1">I BUILD INTELLIGENT PRODUCTS WITH SECURE FOUNDATIONS.</text>
+ <text x="58" y="408" fill="#657B99" font-size="11" letter-spacing="2">RESEARCH → ARCHITECTURE → CODE → DEPLOY</text>
+ <text x="1142" y="408" text-anchor="end" fill="#657B99" font-size="11" letter-spacing="2">KLNCE / INFORMATION TECHNOLOGY</text>
+</g>
+<g transform="translate(922 220)">
+ <circle r="154" fill="none" stroke="#6E88B4" stroke-opacity=".22" stroke-width="1"/>
+ <circle r="132" fill="none" stroke="#55E5D3" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="2 8"/>
+ <circle r="105" fill="none" stroke="#8A9FFF" stroke-opacity=".42" stroke-width="1"/>
+ <path d="M0 -160L139 -80V80L0 160L-139 80V-80Z" fill="none" stroke="url(#edge)" stroke-opacity=".75" stroke-width="1.5"/>
+ <path d="M0 -118L102 -59V59L0 118L-102 59V-59Z" fill="#0C1728" stroke="#496487" stroke-width="1"/>
+ <path d="M0 -118V-160M102 -59L139 -80M102 59L139 80M0 118V160M-102 59L-139 80M-102 -59L-139 -80" stroke="#52E4D1" stroke-opacity=".7"/>
+ <g fill="#52E4D1"><circle cx="0" cy="-160" r="4"/><circle cx="139" cy="-80" r="4"/><circle cx="139" cy="80" r="4"/><circle cx="0" cy="160" r="4"/><circle cx="-139" cy="80" r="4"/><circle cx="-139" cy="-80" r="4"/></g>
+ <path d="M-65 -28H65M-65 0H65M-65 28H65" stroke="#314C70" stroke-width="1"/>
+ <text x="0" y="-8" text-anchor="middle" fill="#F1F6FF" font-size="28" font-weight="700">ARG</text>
+ <text x="0" y="18" text-anchor="middle" fill="#55E5D3" font-size="9" letter-spacing="2">SYSTEM ONLINE</text>
+ <g transform="translate(-78 -190)">
+  <rect width="156" height="24" rx="5" fill="#0B1829" stroke="#3A587A"/>
+  <circle cx="13" cy="12" r="3" fill="#55E5D3"/>
+  <text x="25" y="16" fill="#9CB0CB" font-size="9" letter-spacing="1">SECURE BUILD MODE</text>
+ </g>
+ <g transform="translate(-84 181)">
+  <rect width="168" height="25" rx="5" fill="#0B1829" stroke="#3A587A"/>
+  <text x="84" y="16" text-anchor="middle" fill="#9CB0CB" font-size="9" letter-spacing="1">AI × ENGINEERING</text>
+ </g>
+</g>
+</svg>
