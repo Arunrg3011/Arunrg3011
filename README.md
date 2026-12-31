@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="./assets/cipher-forge-hero.svg" width="100%" alt="Arun RG — Cipher Forge engineering profile" />
+  <img src="./assets/cipher-live-hero.svg" width="100%" alt="Arun RG — animated Cipher Forge AI engineering profile" />
   <br/>
 
   <a href="https://portfolio-arun3011.vercel.app">PORTFOLIO ↗</a>
