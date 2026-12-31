@@ -208,6 +208,6 @@
   <a href="https://www.linkedin.com/in/arunrg3011">LINKEDIN</a> &nbsp;·&nbsp;
   <a href="mailto:rgarun111@gmail.com">EMAIL</a>
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:55DFD0,50:65A8FF,100:B69CFF&height=3&section=footer" width="100%" alt="" />
+  <hr width="72%" />
   <sub>ARUN R. G. / RESEARCH → ENGINEERING → IMPACT</sub>
 </div>
