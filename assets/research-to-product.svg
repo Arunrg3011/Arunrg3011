@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="190" viewBox="0 0 1120 190" role="img" aria-labelledby="title desc">
+<title id="title">Research to product workflow</title><desc id="desc">A four-stage engineering workflow with a moving signal travelling through each stage.</desc>
+<defs>
+ <linearGradient id="line" x1="0" x2="1"><stop stop-color="#55dfd0"/><stop offset=".55" stop-color="#65a8ff"/><stop offset="1" stop-color="#b69cff"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e30"/><stop offset="1" stop-color="#0b1524"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<rect x="1" y="1" width="1118" height="188" rx="16" fill="#081321" stroke="#263b52"/>
+<path d="M105 87H1015" stroke="#47647d" stroke-opacity=".6" stroke-width="2"/>
+<path d="M105 87H1015" stroke="url(#line)" stroke-width="2" stroke-dasharray="7 12" opacity=".9"/>
+<circle cx="105" cy="87" r="38" fill="url(#panel)" stroke="#55dfd0" stroke-width="1.5"/>
+<circle cx="408" cy="87" r="38" fill="url(#panel)" stroke="#65a8ff" stroke-width="1.5"/>
+<circle cx="711" cy="87" r="38" fill="url(#panel)" stroke="#8e9fff" stroke-width="1.5"/>
+<circle cx="1015" cy="87" r="38" fill="url(#panel)" stroke="#b69cff" stroke-width="1.5"/>
+<g fill="#edf5ff" font-family="ui-monospace,monospace" text-anchor="middle">
+ <text x="105" y="93" font-size="18">01</text><text x="408" y="93" font-size="18">02</text><text x="711" y="93" font-size="18">03</text><text x="1015" y="93" font-size="18">04</text>
+</g>
+<g fill="#d8e7f8" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+ <text x="105" y="151">RESEARCH</text><text x="408" y="151">ARCHITECT</text><text x="711" y="151">ENGINEER</text><text x="1015" y="151">DELIVER</text>
+</g>
+<g fill="#7992ac" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">
+ <text x="105" y="169">Understand the problem</text><text x="408" y="169">Design the system</text><text x="711" y="169">Build & validate</text><text x="1015" y="169">Ship & iterate</text>
+</g>
+<circle r="7" fill="#78f0de"><animateMotion dur="5.5s" repeatCount="indefinite" path="M105 87H1015"/><animate attributeName="opacity" values="1;.6;1" dur="1.2s" repeatCount="indefinite"/></circle>
+<circle r="15" fill="#78f0de" opacity=".14" filter="url(#glow)"><animateMotion dur="5.5s" repeatCount="indefinite" path="M105 87H1015"/></circle>
+</svg>
