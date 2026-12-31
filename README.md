@@ -4,18 +4,16 @@
 -->
 
 <div align="center">
-  <img src="assets/fieldnotes-hero.svg" width="100%" alt="Arun R. G. — Build systems. Connect ideas." />
+  <img src="https://raw.githubusercontent.com/Arunrg3011/Arunrg3011/main/assets/fieldnotes-hero.svg" width="100%" alt="Arun R. G. — Build systems. Connect ideas." />
   <br/>
 
-  <a href="https://portfolio-arun3011.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-OPEN%20THE%20WORK-10243A?style=for-the-badge&labelColor=0B1524&color=55DFD0" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/arunrg3011">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-10243A?style=for-the-badge&labelColor=0B1524&color=65A8FF" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Arunrg3011?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-10243A?style=for-the-badge&labelColor=0B1524&color=B69CFF" alt="Repositories" />
-  </a>
+  <p>
+    <a href="https://portfolio-arun3011.vercel.app"><b>↗ PORTFOLIO</b></a>
+    &nbsp; / &nbsp;
+    <a href="https://www.linkedin.com/in/arunrg3011"><b>↗ LINKEDIN</b></a>
+    &nbsp; / &nbsp;
+    <a href="https://github.com/Arunrg3011?tab=repositories"><b>↗ PROJECT ARCHIVE</b></a>
+  </p>
 </div>
 
 <br/>
@@ -51,7 +49,7 @@
 <div align="center">
   <sub>03 / HOW I TURN QUESTIONS INTO WORKING SYSTEMS</sub>
   <br/><br/>
-  <img src="assets/research-to-product.svg" width="100%" alt="Research, architect, engineer, deliver — an animated workflow" />
+  <img src="https://raw.githubusercontent.com/Arunrg3011/Arunrg3011/main/assets/research-to-product.svg" width="100%" alt="Research, architect, engineer, deliver — an animated workflow" />
 </div>
 
 ## Selected work / Systems I've built
@@ -131,7 +129,7 @@
 ## Engineering toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css,react,nextjs,vite,tailwind,nodejs,express,flutter,laravel,postgres,mysql,mongodb,sqlite,prisma,firebase,supabase,git,github,vscode,figma,vercel&perline=9" alt="Technology stack" />
+  <img src="https://raw.githubusercontent.com/Arunrg3011/Arunrg3011/main/assets/stack-atlas.svg" width="100%" alt="Arun's engineering stack atlas" />
 </p>
 
 <table>
@@ -190,10 +188,15 @@
 ## GitHub / live telemetry
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Arunrg3011&show_icons=true&hide_border=true&bg_color=0B1524&title_color=55DFD0&text_color=A9BBD0&icon_color=65A8FF&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunrg3011&layout=compact&hide_border=true&bg_color=0B1524&title_color=55DFD0&text_color=A9BBD0" alt="Most used languages" />
-  <br/>
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arunrg3011&bg_color=0B1524&color=9BB2CA&line=55DFD0&point=65A8FF&area=true&hide_border=true" alt="Contribution activity graph" />
+  <p><b>Explore live GitHub activity</b></p>
+  <p>
+    <a href="https://github.com/Arunrg3011?tab=repositories">Repositories & project history</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Arunrg3011?tab=stars">Starred work</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Arunrg3011/Arunrg3011/commits/main">Profile README commits</a>
+  </p>
+  <p><sub>GitHub's native contribution graph is displayed directly on the profile, below this README.</sub></p>
 </div>
 
 ---
