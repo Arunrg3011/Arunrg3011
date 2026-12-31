@@ -19,7 +19,7 @@
  <text x="105" y="151">RESEARCH</text><text x="408" y="151">ARCHITECT</text><text x="711" y="151">ENGINEER</text><text x="1015" y="151">DELIVER</text>
 </g>
 <g fill="#7992ac" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">
- <text x="105" y="169">Understand the problem</text><text x="408" y="169">Design the system</text><text x="711" y="169">Build & validate</text><text x="1015" y="169">Ship & iterate</text>
+ <text x="105" y="169">Understand the problem</text><text x="408" y="169">Design the system</text><text x="711" y="169">Build &amp; validate</text><text x="1015" y="169">Ship &amp; iterate</text>
 </g>
 <circle r="7" fill="#78f0de"><animateMotion dur="5.5s" repeatCount="indefinite" path="M105 87H1015"/><animate attributeName="opacity" values="1;.6;1" dur="1.2s" repeatCount="indefinite"/></circle>
 <circle r="15" fill="#78f0de" opacity=".14" filter="url(#glow)"><animateMotion dur="5.5s" repeatCount="indefinite" path="M105 87H1015"/></circle>
